@@ -1,0 +1,4449 @@
+{
+  "occupations": [
+    {
+      "serial": "001",
+      "title": "Civil Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "002",
+      "title": "Structural Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "003",
+      "title": "Site Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "004",
+      "title": "Project Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "005",
+      "title": "Construction Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "006",
+      "title": "Highway Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "007",
+      "title": "Transportation Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "008",
+      "title": "Bridge Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "009",
+      "title": "Railway Civil Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "010",
+      "title": "Geotechnical Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "011",
+      "title": "Environmental Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "012",
+      "title": "Water Resources Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "013",
+      "title": "Survey Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "014",
+      "title": "Quantity Surveyor",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "015",
+      "title": "Cost Estimator",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "016",
+      "title": "Building Information Modelling (BIM) Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "017",
+      "title": "Construction Manager",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "018",
+      "title": "Planning Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "019",
+      "title": "Site Supervisor",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "020",
+      "title": "Quality Control Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "021",
+      "title": "Quality Assurance Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "022",
+      "title": "AutoCAD Draftsman",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "023",
+      "title": "Architectural Assistant",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "024",
+      "title": "Building Inspector",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "025",
+      "title": "Materials Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "026",
+      "title": "Real Estate Development Professional",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "027",
+      "title": "Town Planner",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "028",
+      "title": "Urban Planner",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "029",
+      "title": "Infrastructure Consultant",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "030",
+      "title": "Irrigation Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "031",
+      "title": "Pipeline Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "032",
+      "title": "Safety Officer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "033",
+      "title": "Building Services Engineer",
+      "section": "A",
+      "sectionTitle": "CIVIL ENGINEERING, CONSTRUCTION AND INFRASTRUCTURE",
+      "sector": "civil-engineering"
+    },
+    {
+      "serial": "034",
+      "title": "Electrical Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "035",
+      "title": "Power Systems Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "036",
+      "title": "Electrical Design Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "037",
+      "title": "Electrical Maintenance Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "038",
+      "title": "Transmission Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "039",
+      "title": "Distribution Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "040",
+      "title": "Substation Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "041",
+      "title": "Protection Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "042",
+      "title": "Control Systems Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "043",
+      "title": "Electrical Site Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "044",
+      "title": "Industrial Electrician",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "045",
+      "title": "Domestic Electrician",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "046",
+      "title": "Commercial Electrician",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "047",
+      "title": "Electrical Technician",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "048",
+      "title": "Wiring Technician",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "049",
+      "title": "Solar Energy Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "050",
+      "title": "Renewable Energy Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "051",
+      "title": "EV Charging Infrastructure Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "052",
+      "title": "Battery Systems Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "053",
+      "title": "Instrumentation Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "054",
+      "title": "Automation Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "055",
+      "title": "Electrical Supervisor",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "056",
+      "title": "Power Plant Engineer",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "057",
+      "title": "Lift and Elevator Technician",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "058",
+      "title": "Electrical Safety Inspector",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "059",
+      "title": "Wind Energy Technician",
+      "section": "B",
+      "sectionTitle": "ELECTRICAL ENGINEERING AND POWER",
+      "sector": "electrical-power"
+    },
+    {
+      "serial": "060",
+      "title": "Mechanical Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "061",
+      "title": "Design Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "062",
+      "title": "Production Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "063",
+      "title": "Manufacturing Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "064",
+      "title": "Maintenance Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "065",
+      "title": "Automobile Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "066",
+      "title": "Thermal Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "067",
+      "title": "HVAC Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "068",
+      "title": "Robotics Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "069",
+      "title": "Mechatronics Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "070",
+      "title": "Aerospace Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "071",
+      "title": "Marine Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "072",
+      "title": "Tool Design Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "073",
+      "title": "CNC Programmer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "074",
+      "title": "CNC Machine Operator",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "075",
+      "title": "Welding Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "076",
+      "title": "Quality Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "077",
+      "title": "Industrial Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "078",
+      "title": "Plant Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "079",
+      "title": "Service Engineer",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "080",
+      "title": "Automobile Mechanic",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "081",
+      "title": "Diesel Mechanic",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "082",
+      "title": "Fitter",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "083",
+      "title": "Machinist",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "084",
+      "title": "Fabricator",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "085",
+      "title": "Production Supervisor",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "086",
+      "title": "Maintenance Technician",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "087",
+      "title": "Refrigeration Technician",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "088",
+      "title": "Heavy Machinery Technician",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "089",
+      "title": "Industrial Automation Technician",
+      "section": "C",
+      "sectionTitle": "MECHANICAL ENGINEERING AND MANUFACTURING",
+      "sector": "mechanical-manufacturing"
+    },
+    {
+      "serial": "090",
+      "title": "Assistant Loco Pilot",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "091",
+      "title": "Loco Pilot",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "092",
+      "title": "Railway Technician",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "093",
+      "title": "Railway Junior Engineer",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "094",
+      "title": "Senior Section Engineer",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "095",
+      "title": "Railway Civil Engineer",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "096",
+      "title": "Railway Electrical Engineer",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "097",
+      "title": "Railway Mechanical Engineer",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "098",
+      "title": "Railway Signal and Telecommunication Engineer",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "099",
+      "title": "Railway Track Maintainer",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "100",
+      "title": "Pointsman",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "101",
+      "title": "Station Master",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "102",
+      "title": "Goods Train Manager",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "103",
+      "title": "Train Operations Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "104",
+      "title": "Ticket Clerk",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "105",
+      "title": "Commercial and Ticketing Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "106",
+      "title": "Railway Accounts Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "107",
+      "title": "Railway Clerk",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "108",
+      "title": "Railway Administrative Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "109",
+      "title": "Railway Protection Force Constable",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "110",
+      "title": "Railway Protection Force Sub-Inspector",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "111",
+      "title": "Railway Medical Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "112",
+      "title": "Railway Pharmacist",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "113",
+      "title": "Railway Nursing Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "114",
+      "title": "Railway Hospital Professionals",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "115",
+      "title": "Railway Depot Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "116",
+      "title": "Railway Workshop Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "117",
+      "title": "Railway Maintenance Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "118",
+      "title": "Railway Stores and Procurement Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "119",
+      "title": "Railway Management and Planning Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "120",
+      "title": "Metro Train Operator",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "121",
+      "title": "Metro Station Controller",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "122",
+      "title": "Metro Maintenance Staff",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "123",
+      "title": "Metro Engineer",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "124",
+      "title": "Metro Security and Administration",
+      "section": "D",
+      "sectionTitle": "RAILWAYS AND METRO",
+      "sector": "railways-metro"
+    },
+    {
+      "serial": "125",
+      "title": "Civil Services",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "126",
+      "title": "Administrative Services",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "127",
+      "title": "Ministries and Departments",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "128",
+      "title": "Government Ministries' Technical Posts",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "129",
+      "title": "Secretariat Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "130",
+      "title": "Clerical Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "131",
+      "title": "Assistant Section Officer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "132",
+      "title": "Section Officer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "133",
+      "title": "Administrative Officer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "134",
+      "title": "Accounts Officer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "135",
+      "title": "Audit Officer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "136",
+      "title": "Statistical Officer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "137",
+      "title": "Research Officer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "138",
+      "title": "Enforcement Roles",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "139",
+      "title": "Inspector-Level Posts",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "140",
+      "title": "Government Engineering Posts",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "141",
+      "title": "Scientific and Technical Posts",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "142",
+      "title": "Government Medical Posts",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "143",
+      "title": "Government Teaching Posts",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "144",
+      "title": "IAS",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "145",
+      "title": "IPS",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "146",
+      "title": "IFS",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "147",
+      "title": "IRS",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "148",
+      "title": "State Civil Service Officers",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "149",
+      "title": "Government Medical Officers",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "150",
+      "title": "Executive Engineers",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "151",
+      "title": "Assistant Executive Engineers",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "152",
+      "title": "Government College Principals",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "153",
+      "title": "Government Professors (where applicable)",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "154",
+      "title": "Judicial Officers",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "155",
+      "title": "Other Gazetted Technical and Administrative Officers",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "156",
+      "title": "Junior Engineer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "157",
+      "title": "Assistant",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "158",
+      "title": "Clerk",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "159",
+      "title": "Technician",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "160",
+      "title": "Constable",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "161",
+      "title": "Sub-Inspector (where classified as applicable)",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "162",
+      "title": "Tax Assistant",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "163",
+      "title": "Auditor",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "164",
+      "title": "Stenographer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "165",
+      "title": "Data Entry Operator",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "166",
+      "title": "Postal Assistant",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "167",
+      "title": "Railway Technician",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "168",
+      "title": "Track Maintainer",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "169",
+      "title": "Office Assistant",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "170",
+      "title": "Technical Assistant",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "171",
+      "title": "Government Laboratory Technician",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "172",
+      "title": "Other Non-Gazetted Technical and Administrative Personnel",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "173",
+      "title": "State Public Service Commission Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "174",
+      "title": "State Administrative Services",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "175",
+      "title": "Revenue Department Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "176",
+      "title": "Municipal Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "177",
+      "title": "Panchayat Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "178",
+      "title": "State Police Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "179",
+      "title": "State Engineering Services",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "180",
+      "title": "State Healthcare Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "181",
+      "title": "State Education Department Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "182",
+      "title": "State Transport Department Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "183",
+      "title": "Agriculture Department Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "184",
+      "title": "Forest Department Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "185",
+      "title": "State Electricity Board Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "186",
+      "title": "State Judiciary Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "187",
+      "title": "State Clerical Jobs",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "188",
+      "title": "Other Departmental Recruitment",
+      "section": "E",
+      "sectionTitle": "GOVERNMENT EMPLOYMENT (COMPLETE)",
+      "sector": "government"
+    },
+    {
+      "serial": "189",
+      "title": "IPS Officer",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "190",
+      "title": "State Police Officer",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "191",
+      "title": "DSP",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "192",
+      "title": "Police Inspector",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "193",
+      "title": "Sub-Inspector",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "194",
+      "title": "Assistant Sub-Inspector",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "195",
+      "title": "Head Constable",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "196",
+      "title": "Police Constable",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "197",
+      "title": "Traffic Police",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "198",
+      "title": "Cybercrime Police",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "199",
+      "title": "Police Technical Staff",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "200",
+      "title": "Police Forensic Staff",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "201",
+      "title": "Railway Protection Force",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "202",
+      "title": "Central Armed Police Forces",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "203",
+      "title": "CRPF",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "204",
+      "title": "BSF",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "205",
+      "title": "CISF",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "206",
+      "title": "ITBP",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "207",
+      "title": "SSB",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "208",
+      "title": "Intelligence-Related Professional Roles",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "209",
+      "title": "Defence Officers",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "210",
+      "title": "Army Personnel",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "211",
+      "title": "Navy Personnel",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "212",
+      "title": "Air Force Personnel",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "213",
+      "title": "Coast Guard",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "214",
+      "title": "Firefighters",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "215",
+      "title": "Fire Officers",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "216",
+      "title": "Emergency Medical Responders",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "217",
+      "title": "Disaster Management Officers",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "218",
+      "title": "Rescue Personnel",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "219",
+      "title": "Correctional and Prison Services",
+      "section": "F",
+      "sectionTitle": "POLICE, DEFENCE, INTELLIGENCE AND EMERGENCY SERVICES",
+      "sector": "police-defence"
+    },
+    {
+      "serial": "220",
+      "title": "State Road Transport Corporation Bus Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "221",
+      "title": "Private Bus Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "222",
+      "title": "School Bus Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "223",
+      "title": "College Bus Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "224",
+      "title": "Tourist Bus Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "225",
+      "title": "Heavy Vehicle Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "226",
+      "title": "Light Motor Vehicle Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "227",
+      "title": "Commercial Vehicle Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "228",
+      "title": "Truck Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "229",
+      "title": "Lorry Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "230",
+      "title": "Taxi Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "231",
+      "title": "Cab Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "232",
+      "title": "Auto-Rickshaw Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "233",
+      "title": "E-Rickshaw Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "234",
+      "title": "Ambulance Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "235",
+      "title": "Government Vehicle Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "236",
+      "title": "Delivery Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "237",
+      "title": "Logistics Driver",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "238",
+      "title": "Bus Conductor",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "239",
+      "title": "Bus Ticketing Staff",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "240",
+      "title": "Bus Depot Supervisor",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "241",
+      "title": "Bus Depot Manager",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "242",
+      "title": "Transport Officer",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "243",
+      "title": "Fleet Manager",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "244",
+      "title": "Fleet Supervisor",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "245",
+      "title": "Route Planner",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "246",
+      "title": "Traffic Controller",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "247",
+      "title": "Transport Operations Manager",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "248",
+      "title": "Bus Maintenance Technician",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "249",
+      "title": "Automobile Electrician",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "250",
+      "title": "Vehicle Inspector",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "251",
+      "title": "Driving Instructor",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "252",
+      "title": "Vehicle Mechanic",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "253",
+      "title": "Vehicle Body Repair Technician",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "254",
+      "title": "Vehicle Service Advisor",
+      "section": "G",
+      "sectionTitle": "TRANSPORTATION, BUS AND DRIVING",
+      "sector": "transport-driving"
+    },
+    {
+      "serial": "255",
+      "title": "General Physician",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "256",
+      "title": "Surgeon",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "257",
+      "title": "Cardiologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "258",
+      "title": "Neurologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "259",
+      "title": "Dermatologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "260",
+      "title": "Orthopaedic Surgeon",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "261",
+      "title": "Paediatrician",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "262",
+      "title": "Gynaecologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "263",
+      "title": "Radiologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "264",
+      "title": "Psychiatrist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "265",
+      "title": "Anaesthesiologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "266",
+      "title": "Oncologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "267",
+      "title": "Ophthalmologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "268",
+      "title": "ENT Specialist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "269",
+      "title": "Gastroenterologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "270",
+      "title": "Nephrologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "271",
+      "title": "Emergency Medicine Physician",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "272",
+      "title": "Dentist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "273",
+      "title": "Orthodontist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "274",
+      "title": "Veterinary Doctor",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "275",
+      "title": "Nurse",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "276",
+      "title": "Pharmacist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "277",
+      "title": "Physiotherapist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "278",
+      "title": "Occupational Therapist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "279",
+      "title": "Clinical Psychologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "280",
+      "title": "Medical Laboratory Technologist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "281",
+      "title": "Radiology Technician",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "282",
+      "title": "Optometrist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "283",
+      "title": "Dietitian",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "284",
+      "title": "Nutritionist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "285",
+      "title": "Dialysis Technician",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "286",
+      "title": "Operation Theatre Technician",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "287",
+      "title": "Anaesthesia Technician",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "288",
+      "title": "Medical Coder",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "289",
+      "title": "Hospital Administrator",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "290",
+      "title": "Healthcare Data Analyst",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "291",
+      "title": "Public Health Professional",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "292",
+      "title": "Medical Researcher",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "293",
+      "title": "Biomedical Engineer",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "294",
+      "title": "Health Informatics Specialist",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "295",
+      "title": "Emergency Medical Technician",
+      "section": "H",
+      "sectionTitle": "MEDICINE AND HEALTHCARE",
+      "sector": "medicine-healthcare"
+    },
+    {
+      "serial": "296",
+      "title": "Prompt Engineer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "297",
+      "title": "Prompt Designer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "298",
+      "title": "AI Workflow Designer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "299",
+      "title": "AI Automation Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "300",
+      "title": "AI Agent Developer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "301",
+      "title": "AI Trainer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "302",
+      "title": "AI Data Annotator",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "303",
+      "title": "Data Labeling Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "304",
+      "title": "AI Response Evaluator",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "305",
+      "title": "LLM Evaluator",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "306",
+      "title": "AI Safety Researcher",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "307",
+      "title": "AI Red-Team Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "308",
+      "title": "AI Quality Analyst",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "309",
+      "title": "AI Content Reviewer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "310",
+      "title": "AI Model Tester",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "311",
+      "title": "AI Product Manager",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "312",
+      "title": "Machine Learning Engineer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "313",
+      "title": "NLP Engineer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "314",
+      "title": "Computer Vision Engineer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "315",
+      "title": "Generative AI Developer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "316",
+      "title": "AI Integration Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "317",
+      "title": "Data Quality Analyst",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "318",
+      "title": "Knowledge Base Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "319",
+      "title": "Technical Documentation Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "320",
+      "title": "Software QA Engineer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "321",
+      "title": "Manual Tester",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "322",
+      "title": "Automation Tester",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "323",
+      "title": "Software Debugging Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "324",
+      "title": "Code Reviewer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "325",
+      "title": "Proofreader",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "326",
+      "title": "Copy Editor",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "327",
+      "title": "Technical Editor",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "328",
+      "title": "Content Quality Analyst",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "329",
+      "title": "Document Verification Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "330",
+      "title": "Data Validation Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "331",
+      "title": "Digital Process Specialist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "332",
+      "title": "Social Media Influencer",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "333",
+      "title": "Instagram Creator",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "334",
+      "title": "YouTube Creator",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "335",
+      "title": "Short-Form Video Creator",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "336",
+      "title": "Content Creator",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "337",
+      "title": "UGC Creator",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "338",
+      "title": "Livestreamer",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "339",
+      "title": "Podcaster",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "340",
+      "title": "Streamer",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "341",
+      "title": "Gaming Creator",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "342",
+      "title": "Social Media Manager",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "343",
+      "title": "Social Media Strategist",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "344",
+      "title": "Influencer Marketing Manager",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "345",
+      "title": "Influencer Talent Manager",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "346",
+      "title": "Creator Partnerships Manager",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "347",
+      "title": "Brand Collaboration Manager",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "348",
+      "title": "Community Manager",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "349",
+      "title": "Video Editor",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "350",
+      "title": "Motion Graphics Designer",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "351",
+      "title": "Thumbnail Designer",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "352",
+      "title": "Content Writer",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "353",
+      "title": "Digital Marketing Consultant",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "354",
+      "title": "Creator Economy Entrepreneur",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "355",
+      "title": "Personal Branding Consultant",
+      "section": "J",
+      "sectionTitle": "SOCIAL MEDIA, INFLUENCER AND CREATOR ECONOMY",
+      "sector": "social-media-creator"
+    },
+    {
+      "serial": "356",
+      "title": "Logistics Manager",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "357",
+      "title": "Supply Chain Manager",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "358",
+      "title": "Warehouse Manager",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "359",
+      "title": "Warehouse Supervisor",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "360",
+      "title": "Warehouse Associate",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "361",
+      "title": "Inventory Controller",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "362",
+      "title": "Procurement Officer",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "363",
+      "title": "Purchasing Manager",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "364",
+      "title": "Delivery Executive",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "365",
+      "title": "Courier Delivery Agent",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "366",
+      "title": "Package Sorting Staff",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "367",
+      "title": "Shipping Coordinator",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "368",
+      "title": "Port Operations Staff",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "369",
+      "title": "Freight Forwarding Specialist",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "370",
+      "title": "Customs Broker",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "371",
+      "title": "Import/Export Executive",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "372",
+      "title": "Fleet Operations Manager",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "373",
+      "title": "Transportation Planner",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "374",
+      "title": "Distribution Manager",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "375",
+      "title": "Cold Chain Specialist",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "376",
+      "title": "Supply Chain Analyst",
+      "section": "K",
+      "sectionTitle": "LOGISTICS, SUPPLY CHAIN AND DELIVERY",
+      "sector": "logistics-supply-chain"
+    },
+    {
+      "serial": "377",
+      "title": "Retail Store Manager",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "378",
+      "title": "Shopkeeper",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "379",
+      "title": "Cashier",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "380",
+      "title": "Sales Executive",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "381",
+      "title": "Sales Representative",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "382",
+      "title": "Business Development Executive",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "383",
+      "title": "Insurance Agent",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "384",
+      "title": "Banking Sales Executive",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "385",
+      "title": "Customer Support Executive",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "386",
+      "title": "Call Centre Agent",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "387",
+      "title": "Customer Success Manager",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "388",
+      "title": "Relationship Manager",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "389",
+      "title": "Field Sales Officer",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "390",
+      "title": "Merchandiser",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "391",
+      "title": "Retail Operations Manager",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "392",
+      "title": "E-commerce Operations Executive",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "393",
+      "title": "Storekeeper",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "394",
+      "title": "Franchise Manager",
+      "section": "L",
+      "sectionTitle": "RETAIL, SALES AND CUSTOMER SERVICE",
+      "sector": "retail-sales"
+    },
+    {
+      "serial": "395",
+      "title": "Farmer",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "396",
+      "title": "Agricultural Entrepreneur",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "397",
+      "title": "Agronomist",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "398",
+      "title": "Agriculture Officer",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "399",
+      "title": "Agricultural Scientist",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "400",
+      "title": "Farm Manager",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "401",
+      "title": "Dairy Farmer",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "402",
+      "title": "Dairy Technologist",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "403",
+      "title": "Poultry Farmer",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "404",
+      "title": "Fisheries Professional",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "405",
+      "title": "Aquaculture Technician",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "406",
+      "title": "Horticulturist",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "407",
+      "title": "Floriculturist",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "408",
+      "title": "Veterinary Professional",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "409",
+      "title": "Animal Health Worker",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "410",
+      "title": "Livestock Manager",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "411",
+      "title": "Food Processing Specialist",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "412",
+      "title": "Agricultural Machinery Technician",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "413",
+      "title": "Farm Equipment Dealer",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "414",
+      "title": "Organic Farming Entrepreneur",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "415",
+      "title": "Agritech Founder",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "416",
+      "title": "Food Supply Chain Professional",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "417",
+      "title": "Rural Development Professional",
+      "section": "M",
+      "sectionTitle": "AGRICULTURE, ANIMAL CARE AND RURAL INDUSTRIES",
+      "sector": "agriculture-rural"
+    },
+    {
+      "serial": "418",
+      "title": "Chef",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "419",
+      "title": "Head Chef",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "420",
+      "title": "Pastry Chef",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "421",
+      "title": "Baker",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "422",
+      "title": "Restaurant Manager",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "423",
+      "title": "Hotel Manager",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "424",
+      "title": "Hotel Receptionist",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "425",
+      "title": "Housekeeping Staff",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "426",
+      "title": "Waiter",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "427",
+      "title": "Catering Manager",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "428",
+      "title": "Food Service Supervisor",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "429",
+      "title": "Event Planner",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "430",
+      "title": "Wedding Planner",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "431",
+      "title": "Travel Agent",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "432",
+      "title": "Tour Operator",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "433",
+      "title": "Tourism Entrepreneur",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "434",
+      "title": "Beautician",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "435",
+      "title": "Hair Stylist",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "436",
+      "title": "Barber",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "437",
+      "title": "Makeup Artist",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "438",
+      "title": "Cosmetologist",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "439",
+      "title": "Spa Therapist",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "440",
+      "title": "Fitness Trainer",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "441",
+      "title": "Yoga Instructor",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "442",
+      "title": "Personal Trainer",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "443",
+      "title": "Wellness Entrepreneur",
+      "section": "N",
+      "sectionTitle": "HOSPITALITY, FOOD AND PERSONAL SERVICES",
+      "sector": "hospitality-food"
+    },
+    {
+      "serial": "1221",
+      "title": "Playback Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1222",
+      "title": "Hindustani Classical Vocalist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1223",
+      "title": "Carnatic Classical Vocalist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1224",
+      "title": "Folk Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1225",
+      "title": "Devotional Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1226",
+      "title": "Ghazal Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1227",
+      "title": "Qawwali Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1228",
+      "title": "Sufi Music Vocalist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1229",
+      "title": "Bhajan Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1230",
+      "title": "Choir Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1231",
+      "title": "Opera Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1232",
+      "title": "Western Classical Vocalist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1233",
+      "title": "Jazz Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1234",
+      "title": "Pop Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1235",
+      "title": "Rock Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1236",
+      "title": "Rapper / Rap Vocalist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1237",
+      "title": "R&B Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1238",
+      "title": "Independent Recording Artist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1239",
+      "title": "Session Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1240",
+      "title": "Background Vocalist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1241",
+      "title": "Live Event Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1242",
+      "title": "Wedding and Function Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1243",
+      "title": "Advertising Jingle Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1244",
+      "title": "Regional-Language Singer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1245",
+      "title": "Children's Music Performer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1246",
+      "title": "Singer-Songwriter",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1247",
+      "title": "Vocal Coach",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1248",
+      "title": "Singing Teacher",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1249",
+      "title": "Choir Director",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1250",
+      "title": "Vocal Arranger",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1251",
+      "title": "Music Composer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1252",
+      "title": "Music Producer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1253",
+      "title": "Music Arranger",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1254",
+      "title": "Orchestrator",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1255",
+      "title": "Orchestra Conductor",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1256",
+      "title": "Session Musician",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1257",
+      "title": "Accompanist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1258",
+      "title": "Percussionist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1259",
+      "title": "Drummer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1260",
+      "title": "Guitarist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1261",
+      "title": "Bass Guitarist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1262",
+      "title": "Pianist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1263",
+      "title": "Keyboard Player",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1264",
+      "title": "Violinist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1265",
+      "title": "Flutist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1266",
+      "title": "Sitar Player",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1267",
+      "title": "Tabla Artist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1268",
+      "title": "Mridangam Artist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1269",
+      "title": "Veena Player",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1270",
+      "title": "Sarod Player",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1271",
+      "title": "Shehnai Player",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1272",
+      "title": "Nadaswaram Artist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1273",
+      "title": "Saxophonist",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1274",
+      "title": "Trumpeter",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1275",
+      "title": "Film Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1276",
+      "title": "Assistant Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1277",
+      "title": "Dance Director",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1278",
+      "title": "Stage Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1279",
+      "title": "Television Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1280",
+      "title": "Music Video Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1281",
+      "title": "Live Event Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1282",
+      "title": "Wedding Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1283",
+      "title": "Classical Dance Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1284",
+      "title": "Bharatanatyam Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1285",
+      "title": "Kathak Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1286",
+      "title": "Kuchipudi Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1287",
+      "title": "Odissi Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1288",
+      "title": "Folk Dance Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1289",
+      "title": "Contemporary Dance Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1290",
+      "title": "Hip-Hop Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1291",
+      "title": "Ballet Choreographer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1292",
+      "title": "Dance Rehearsal Director",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1293",
+      "title": "Dance Captain",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1294",
+      "title": "Movement Director",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1295",
+      "title": "Movement Coach",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1296",
+      "title": "Dance Teacher",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1297",
+      "title": "Dance Instructor",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1298",
+      "title": "Classical Dance Teacher",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1299",
+      "title": "Nattuvanar",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1300",
+      "title": "Dance Company Artistic Director",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1301",
+      "title": "Dance Fitness Instructor",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1302",
+      "title": "Competition Dance Coach",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1303",
+      "title": "Bharatanatyam Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1304",
+      "title": "Kathak Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1305",
+      "title": "Kuchipudi Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1306",
+      "title": "Odissi Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1307",
+      "title": "Kathakali Performer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1308",
+      "title": "Folk Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1309",
+      "title": "Contemporary Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1310",
+      "title": "Hip-Hop Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1311",
+      "title": "Ballet Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1312",
+      "title": "Ballroom Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1313",
+      "title": "Backup Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1314",
+      "title": "Stage Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1315",
+      "title": "Film and Television Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1316",
+      "title": "Dance Ensemble Performer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1317",
+      "title": "Acrobatic Dancer",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1318",
+      "title": "Music Talent Manager",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1319",
+      "title": "Music Artist Manager",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1320",
+      "title": "Music Booking Agent",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1321",
+      "title": "Concert and Tour Manager",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1322",
+      "title": "Live Music Promoter",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1323",
+      "title": "Music Label A&R Executive",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1324",
+      "title": "Dance Studio Manager",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1325",
+      "title": "Dance Academy Director",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1326",
+      "title": "Performing Arts Programme Coordinator",
+      "section": "P",
+      "sectionTitle": "SINGING, MUSIC, DANCE AND CHOREOGRAPHY (continues numbering at 1221)",
+      "sector": "music-dance"
+    },
+    {
+      "serial": "1330",
+      "title": "Software Engineer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "1331",
+      "title": "Backend Developer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "1332",
+      "title": "Full-Stack Developer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "1333",
+      "title": "Frontend Developer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "1334",
+      "title": "Data Scientist",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "1335",
+      "title": "Data Analyst",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "1336",
+      "title": "DevOps Engineer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    },
+    {
+      "serial": "1337",
+      "title": "Cloud Engineer",
+      "section": "I",
+      "sectionTitle": "AI, PROMPT ENGINEERING AND EMERGING DIGITAL JOBS",
+      "sector": "software-it-ai"
+    }
+  ],
+  "businesses": [
+    {
+      "id": "B001",
+      "title": "Grocery Stores",
+      "group": "Traditional"
+    },
+    {
+      "id": "B002",
+      "title": "Retail Shops",
+      "group": "Traditional"
+    },
+    {
+      "id": "B003",
+      "title": "Wholesale Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B004",
+      "title": "Clothing Stores",
+      "group": "Traditional"
+    },
+    {
+      "id": "B005",
+      "title": "Restaurants",
+      "group": "Traditional"
+    },
+    {
+      "id": "B006",
+      "title": "Hotels",
+      "group": "Traditional"
+    },
+    {
+      "id": "B007",
+      "title": "Bakeries",
+      "group": "Traditional"
+    },
+    {
+      "id": "B008",
+      "title": "Supermarkets",
+      "group": "Traditional"
+    },
+    {
+      "id": "B009",
+      "title": "Medical Shops",
+      "group": "Traditional"
+    },
+    {
+      "id": "B010",
+      "title": "Diagnostic Centres",
+      "group": "Traditional"
+    },
+    {
+      "id": "B011",
+      "title": "Transport Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B012",
+      "title": "Construction Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B013",
+      "title": "Real Estate Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B014",
+      "title": "Repair Shops",
+      "group": "Traditional"
+    },
+    {
+      "id": "B015",
+      "title": "Automobile Workshops",
+      "group": "Traditional"
+    },
+    {
+      "id": "B016",
+      "title": "Manufacturing Units",
+      "group": "Traditional"
+    },
+    {
+      "id": "B017",
+      "title": "Agriculture Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B018",
+      "title": "Dairy Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B019",
+      "title": "Poultry Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B020",
+      "title": "Fisheries Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B021",
+      "title": "Beauty Parlours",
+      "group": "Traditional"
+    },
+    {
+      "id": "B022",
+      "title": "Salons",
+      "group": "Traditional"
+    },
+    {
+      "id": "B023",
+      "title": "Coaching Centres",
+      "group": "Traditional"
+    },
+    {
+      "id": "B024",
+      "title": "Educational Institutions",
+      "group": "Traditional"
+    },
+    {
+      "id": "B025",
+      "title": "Event Management Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B026",
+      "title": "Travel Agencies",
+      "group": "Traditional"
+    },
+    {
+      "id": "B027",
+      "title": "Catering Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B028",
+      "title": "Printing Businesses",
+      "group": "Traditional"
+    },
+    {
+      "id": "B029",
+      "title": "Software Companies",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B030",
+      "title": "SaaS Startups",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B031",
+      "title": "Mobile Application Businesses",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B032",
+      "title": "Web Development Agencies",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B033",
+      "title": "AI Automation Agencies",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B034",
+      "title": "AI Consulting Businesses",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B035",
+      "title": "Cybersecurity Companies",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B036",
+      "title": "IT Services Companies",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B037",
+      "title": "Digital Marketing Agencies",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B038",
+      "title": "Website Design Agencies",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B039",
+      "title": "E-commerce Businesses",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B040",
+      "title": "Online Marketplaces",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B041",
+      "title": "Digital Product Businesses",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B042",
+      "title": "Online Education Businesses",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B043",
+      "title": "Subscription Businesses",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B044",
+      "title": "Content Creation Businesses",
+      "group": "Technology and digital"
+    },
+    {
+      "id": "B045",
+      "title": "Film Production Houses",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B046",
+      "title": "Film Distribution Businesses",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B047",
+      "title": "Music Production Studios",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B048",
+      "title": "Photography Studios",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B049",
+      "title": "Animation Studios",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B050",
+      "title": "VFX Companies",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B051",
+      "title": "Talent Management Agencies",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B052",
+      "title": "Influencer Agencies",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B053",
+      "title": "Advertising Agencies",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B054",
+      "title": "Public Relations Agencies",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B055",
+      "title": "Creative Design Studios",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B056",
+      "title": "Video Production Agencies",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B057",
+      "title": "Podcast Production Businesses",
+      "group": "Media and creative"
+    },
+    {
+      "id": "B058",
+      "title": "Accounting Firms",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B059",
+      "title": "Legal Firms",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B060",
+      "title": "Consultancy Businesses",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B061",
+      "title": "Architecture Firms",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B062",
+      "title": "Civil Engineering Consultancies",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B063",
+      "title": "Electrical Contracting Businesses",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B064",
+      "title": "Mechanical Maintenance Businesses",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B065",
+      "title": "Recruitment Agencies",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B066",
+      "title": "HR Consultancies",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B067",
+      "title": "Training Centres",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B068",
+      "title": "Repair Services",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B069",
+      "title": "Home Services",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B070",
+      "title": "Facility Management",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B071",
+      "title": "Healthcare Consulting",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B072",
+      "title": "Logistics Consulting",
+      "group": "Professional and service"
+    },
+    {
+      "id": "B073",
+      "title": "Renewable Energy Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B074",
+      "title": "Electric Vehicle Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B075",
+      "title": "Solar Installation Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B076",
+      "title": "Waste Recycling Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B077",
+      "title": "Environmental Startups",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B078",
+      "title": "Agritech Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B079",
+      "title": "Food Technology Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B080",
+      "title": "Fintech Startups",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B081",
+      "title": "Healthtech Startups",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B082",
+      "title": "Edtech Startups",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B083",
+      "title": "Proptech Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B084",
+      "title": "Tourism Startups",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B085",
+      "title": "Social Enterprises",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B086",
+      "title": "Cooperative Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B087",
+      "title": "Rural Enterprises",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B088",
+      "title": "Franchise Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B089",
+      "title": "Export and Import Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B090",
+      "title": "D2C Brands",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B091",
+      "title": "Cloud Kitchens",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B092",
+      "title": "Dropshipping Businesses",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B093",
+      "title": "Freelance Agencies",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B094",
+      "title": "Marketplace Sellers",
+      "group": "New-age and other"
+    },
+    {
+      "id": "B095",
+      "title": "Independent Music Label",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B096",
+      "title": "Recording Studio",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B097",
+      "title": "Vocal Training Academy",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B098",
+      "title": "Choir and Vocal Ensemble Organisation",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B099",
+      "title": "Dance Studio",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B100",
+      "title": "Dance Academy",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B101",
+      "title": "Choreography Agency",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B102",
+      "title": "Dance Event and Wedding Choreography Service",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B103",
+      "title": "Live Music and Concert Production Company",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B104",
+      "title": "Artist Management Agency",
+      "group": "Music and dance"
+    },
+    {
+      "id": "B105",
+      "title": "Music and Dance Talent Agency",
+      "group": "Music and dance"
+    }
+  ],
+  "duplicateSerials": [],
+  "sections": {
+    "A": "civil-engineering",
+    "B": "electrical-power",
+    "C": "mechanical-manufacturing",
+    "D": "railways-metro",
+    "E": "government",
+    "F": "police-defence",
+    "G": "transport-driving",
+    "H": "medicine-healthcare",
+    "I": "software-it-ai",
+    "J": "social-media-creator",
+    "K": "logistics-supply-chain",
+    "L": "retail-sales",
+    "M": "agriculture-rural",
+    "N": "hospitality-food",
+    "O": "other-specialised",
+    "P": "music-dance"
+  }
+}

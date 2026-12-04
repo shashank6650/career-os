@@ -1,0 +1,104 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "MARG \u2014 Not sure what to become? Start here."
+    },
+    {
+      "path": "/home",
+      "title": "Home \u2014 Choose a sector"
+    },
+    {
+      "path": "/explore",
+      "title": "All Occupations"
+    },
+    {
+      "path": "/sector/:id",
+      "title": "Sector"
+    },
+    {
+      "path": "/career/:serial",
+      "title": "Career path"
+    },
+    {
+      "path": "/quiz",
+      "title": "MARG Compass \u2014 Career Quiz"
+    },
+    {
+      "path": "/businesses",
+      "title": "Business Explorer"
+    },
+    {
+      "path": "/business/:id",
+      "title": "Business roadmap"
+    },
+    {
+      "path": "/jobs",
+      "title": "All Jobs Portal"
+    },
+    {
+      "path": "/government",
+      "title": "Government Careers"
+    },
+    {
+      "path": "/compare",
+      "title": "Compare careers"
+    },
+    {
+      "path": "/my-plan",
+      "title": "My Plan"
+    },
+    {
+      "path": "/roadmaps",
+      "title": "Roadmaps"
+    },
+    {
+      "path": "/coverage",
+      "title": "Coverage Audit"
+    },
+    {
+      "path": "/opportunities",
+      "title": "Opportunities and official portals"
+    },
+    {
+      "path": "/employers",
+      "title": "Employer and recruitment resources"
+    },
+    {
+      "path": "/railway",
+      "title": "Railway Careers"
+    },
+    {
+      "path": "/engineering",
+      "title": "Engineering Jobs"
+    },
+    {
+      "path": "/medical",
+      "title": "Medical Careers"
+    },
+    {
+      "path": "/transport",
+      "title": "Transport and Driving Jobs"
+    },
+    {
+      "path": "/ai",
+      "title": "Emerging AI Careers"
+    },
+    {
+      "path": "/creator",
+      "title": "Influencer and Creator Careers"
+    },
+    {
+      "path": "/music-dance",
+      "title": "Singing, Music, Choreography and Dance Careers"
+    },
+    {
+      "path": "/skilled",
+      "title": "Skilled and Vocational Jobs"
+    },
+    {
+      "path": "/404",
+      "title": "Not found"
+    }
+  ]
+}
